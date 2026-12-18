@@ -1,0 +1,17 @@
+{
+  "name": "agr-direct-farmer-purchase-01tndn",
+  "displayName": "Lập Bảng kê thu mua nông sản trực tiếp từ nông dân (Mẫu 01/TNDN)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-direct-farmer-purchase-01tndn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập Bảng kê thu mua nông sản trực tiếp từ nông dân (Mẫu 01/TNDN) - lập đúng, đủ và hợp pháp Bảng kê thu mua hàng hóa | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-direct-farmer-purchase-01tndn cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-direct-farmer-purchase-01tndn"
+  ]
+}
